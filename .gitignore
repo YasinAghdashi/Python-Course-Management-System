@@ -1,0 +1,36 @@
+<<<<<<< HEAD
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.spyproject/
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+=======
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.spyproject/
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+>>>>>>> origin/main
+Thumbs.db
